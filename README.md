@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <strong>Cybersecurity Engineer · Linux & Windows Systems · Vulnerability Research · Software Development · Automation</strong>
+  <strong>Cybersecurity Engineer · Kali Linux · Vulnerability Research · Defensive Security · Automation</strong>
 </p>
 
 <p align="center">
@@ -33,19 +33,18 @@ flowchart TB
     M["m4ckDev<br/>Cybersecurity + Linux Engineering"]
 
     M --> SEC["CYBERSECURITY"]
-    M --> DEV["SOFTWARE"]
+    M --> DEV["SECURITY TOOLING"]
     M --> INFRA["INFRASTRUCTURE"]
 
     SEC --> CDB["CyberDatabase<br/>Knowledge · Labs · OSINT · CTI"]
     SEC --> RES["Vulnerability Research<br/>CVE Analysis · Metasploit · Detection"]
     SEC --> SOC["Defensive Security<br/>Wazuh · SIEM · Threat Hunting"]
     SEC --> NOTES["Cybersecurity Notes<br/>Coursework · Labs · Cheat Sheets"]
-    SEC --> MOBILE["Mobile & Wireless<br/>Android · NetHunter · Device Security"]
+    SEC --> WIRE["Wireless Security<br/>Authorized Network Research"]
 
-    DEV --> IOS["iOS Applications<br/>Swift · SwiftUI"]
-    IOS --> CS["CarrySplit"]
-    IOS --> NL["NudgList"]
-    IOS --> LL["LumaLilt"]
+    DEV --> AUDIT["NetworkAuditToolkit<br/>Network Assessment · Reporting"]
+    DEV --> SCRIPT["Python · Bash · PowerShell<br/>Security Automation"]
+    DEV --> DOC["Cheat Sheets · Documentation<br/>Reproducible Workflows"]
 
     INFRA --> KALI["Kali Linux<br/>Primary Security Workstation"]
     INFRA --> UBUNTU["Ubuntu Server<br/>Services · Self-Hosting"]
@@ -59,7 +58,7 @@ flowchart TB
 
     class M root;
     class SEC,DEV,INFRA major;
-    class CDB,RES,SOC,NOTES,MOBILE,IOS,CS,NL,LL,KALI,UBUNTU,WIN,LAB,AUTO node;
+    class CDB,RES,SOC,NOTES,WIRE,AUDIT,SCRIPT,DOC,KALI,UBUNTU,WIN,LAB,AUTO node;
 ~~~
 
 <p align="center">
@@ -83,26 +82,13 @@ Security knowledge base, authorized labs, OSINT, CTI, CyberDeck research, automa
 </td>
 <td width="50%" valign="top">
 
-### 📱 [GooglePixel](https://github.com/m4ckDev/GooglePixel)
+### 🔎 [OSINT](https://github.com/m4ckDev/OSINT)
 
-**Android kernel + device security**
+**Open-source intelligence resource collection**
 
-Google Pixel security work including Bluejay kernel development, Kali NetHunter, external wireless hardware, RTW88/RTL8812AU integration, and monitor-mode validation.
+Curated tools, bookmarks, and investigative references for responsible OSINT research.
 
-<code>android</code> <code>kernel</code> <code>nethunter</code> <code>wireless</code> <code>rtw88</code>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📚 [Cybersecurity-Notes](https://github.com/m4ckDev/Cybersecurity-Notes)
-
-**Cybersecurity coursework and practical study vault**
-
-Version-controlled course notes, authorized lab write-ups, cheat sheets, tool references, exam preparation, and reusable documentation templates.
-
-<code>cybersecurity</code> <code>education</code> <code>markdown</code> <code>labs</code>
+<code>osint</code> <code>research</code> <code>cti</code> <code>resources</code>
 
 </td>
 <td width="50%" valign="top">
@@ -118,37 +104,13 @@ Python-based network inventory, service identification, security configuration a
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-### 🦜 [ParrotOS](https://github.com/m4ckDev/ParrotOS)
-
-**Linux security workstation research**
-
-Earlier Parrot OS customization and ongoing reference material for Linux troubleshooting, security tooling, driver work, hardening, and reproducible configuration.
-
-<code>linux</code> <code>parrot</code> <code>security</code> <code>networking</code> <code>automation</code>
-
-</td>
-<td width="50%" valign="top">
-
-### ⚔️ [Android Custom Offensive Security](https://github.com/m4ckDev/Android_Custom_Offensive_Security)
-
-**Authorized mobile security research**
-
-Android-focused tooling and research for controlled labs, owned devices, and authorized assessment environments.
-
-<code>android</code> <code>mobile-security</code> <code>research</code> <code>lab</code>
-
-</td>
-</tr>
-<tr>
 <td colspan="2" valign="top">
 
 ### 🖥️ Current Research & Lab Infrastructure
 
 **Kali Linux · Ubuntu Server · Windows**
 
-My primary security workstation is Kali Linux, supported by Ubuntu Server and Windows environments for systems administration, defensive monitoring, software development, and controlled security research.
+My primary security workstation is Kali Linux, supported by Ubuntu Server and Windows environments for systems administration, defensive monitoring, automation, and controlled security research.
 
 Current work includes CVE documentation, Metasploit Framework reference material, patch verification research, Wazuh/SIEM monitoring, Proxmox virtualization, and reproducible lab exercises. Sensitive research stays private until appropriate for disclosure.
 
@@ -180,24 +142,40 @@ PowerShell · administration · development · endpoint security
 </tr>
 </table>
 
-## APPLICATIONS
+## CREATOR CORNER
 
 <table>
 <tr>
-<td align="center" width="33%">
-<h3><a href="https://github.com/m4ckDev/CarrySplit">CarrySplit</a></h3>
-<p>Native iOS application development and deployment.</p>
+<td width="50%" valign="top">
+
+### 🎬 Make something worth sharing
+
+I welcome cybersecurity educators, YouTubers, streamers, researchers, and technical writers who want to turn practical security knowledge into useful content.
+
+- Kali Linux and home lab walkthroughs
+- Defensive security and SOC demonstrations
+- Public repository reviews and learning resources
+- Network auditing and security automation
+- CVE research methodology and patch validation
+
 </td>
-<td align="center" width="33%">
-<h3><a href="https://github.com/m4ckDev/NudgList">NudgList</a></h3>
-<p>Focused mobile product development for iOS.</p>
-</td>
-<td align="center" width="33%">
-<h3><a href="https://github.com/m4ckDev/LumaLilt">LumaLilt</a></h3>
-<p>Offline color-puzzle experience for iPhone and iPad.</p>
+<td width="50%" valign="top">
+
+### 🤝 Start here
+
+- [CyberDatabase](https://github.com/m4ckDev/CyberDatabase) — security knowledge and research
+- [Cybersecurity-Notes](https://github.com/m4ckDev/Cybersecurity-Notes) — study material and lab documentation
+- [NetworkAuditToolkit](https://github.com/m4ckDev/NetworkAuditToolkit) — network assessment utilities
+
+Feature public resources in your content according to their respective licenses. Credit and links back to the original repository are appreciated. For collaboration ideas, open a relevant issue or connect through my website.
+
 </td>
 </tr>
 </table>
+
+<p align="center">
+  <strong>Explore the repositories · Star what helps · Follow for new resources</strong>
+</p>
 
 <p align="center">
   <img src="./assets/section-divider.svg" width="88%" alt="">
@@ -209,26 +187,25 @@ PowerShell · administration · development · endpoint security
   <img src="https://img.shields.io/badge/Linux-111111?style=for-the-badge&logo=linux&logoColor=white" alt="Linux">
   <img src="https://img.shields.io/badge/Ubuntu_Server-111111?style=for-the-badge&logo=ubuntu&logoColor=E95420" alt="Ubuntu Server">
   <img src="https://img.shields.io/badge/Windows-111111?style=for-the-badge&logo=microsoft&logoColor=0078D4" alt="Windows">
-  <img src="https://img.shields.io/badge/Android-111111?style=for-the-badge&logo=android&logoColor=3DDC84" alt="Android">
   <img src="https://img.shields.io/badge/Kali_Linux-111111?style=for-the-badge&logo=kalilinux&logoColor=557C94" alt="Kali Linux">
   <img src="https://img.shields.io/badge/Metasploit-111111?style=for-the-badge&logo=metasploit&logoColor=2596CD" alt="Metasploit">
   <img src="https://img.shields.io/badge/Proxmox-111111?style=for-the-badge&logo=proxmox&logoColor=E57000" alt="Proxmox">
   <img src="https://img.shields.io/badge/Wazuh-111111?style=for-the-badge&logoColor=white" alt="Wazuh">
   <img src="https://img.shields.io/badge/PowerShell-111111?style=for-the-badge&logo=powershell&logoColor=5391FE" alt="PowerShell">
-  <img src="https://img.shields.io/badge/Swift-111111?style=for-the-badge&logo=swift&logoColor=F05138" alt="Swift">
   <img src="https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python">
+  <img src="https://img.shields.io/badge/Bash-111111?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash">
+  <img src="https://img.shields.io/badge/Wireshark-111111?style=for-the-badge&logo=wireshark&logoColor=1679A7" alt="Wireshark">
+  <img src="https://img.shields.io/badge/Nmap-111111?style=for-the-badge" alt="Nmap">
   <img src="https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=F05032" alt="Git">
   <img src="https://img.shields.io/badge/Docker-111111?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker">
   <img src="https://img.shields.io/badge/PostgreSQL-111111?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/Supabase-111111?style=for-the-badge&logo=supabase&logoColor=3FCF8E" alt="Supabase">
-  <img src="https://img.shields.io/badge/Vercel-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel">
 </p>
 
 <table>
 <tr>
 <td width="25%" align="center"><strong>Security</strong><br>CVE Research · OSINT · CTI · Detection</td>
-<td width="25%" align="center"><strong>Systems</strong><br>Kali · Ubuntu Server · Windows · Android</td>
-<td width="25%" align="center"><strong>Software</strong><br>Swift · Python · PowerShell · APIs</td>
+<td width="25%" align="center"><strong>Systems</strong><br>Kali · Ubuntu Server · Windows</td>
+<td width="25%" align="center"><strong>Automation</strong><br>Python · Bash · PowerShell · APIs</td>
 <td width="25%" align="center"><strong>Infrastructure</strong><br>Proxmox · Wazuh · Networking · Self-hosting</td>
 </tr>
 </table>
@@ -269,8 +246,8 @@ PowerShell · administration · development · endpoint security
 [06] OSINT / Cyber Threat Intelligence / Network Auditing
 [07] Cybersecurity Coursework / Technical Documentation
 [08] Python / PowerShell / APIs / Automation
-[09] Android / Kali NetHunter / Wireless Security
-[10] Swift / SwiftUI / iOS Application Development
+[09] Wireless Security / Network Monitoring / Protocol Analysis
+[10] Security Education / Creator Collaboration / Open Resources
 ~~~
 
 ## SUPPORT THE WORK
@@ -279,7 +256,7 @@ PowerShell · administration · development · endpoint security
 <tr>
 <td width="68%" valign="middle">
 
-Open-source security documentation, software development, device testing, lab infrastructure, hosting, and hardware all have real costs.
+Open-source security documentation, research, lab infrastructure, hosting, and hardware all have real costs.
 
 If this work saves you time, teaches you something useful, or helps you build your own lab, sponsorship directly supports continued development.
 
