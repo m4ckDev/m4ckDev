@@ -51,7 +51,7 @@
   <text x="96" y="117" fill="#f6f7fb" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="60" font-weight="800" letter-spacing="2">m4ckDev</text>
   <text x="99" y="157" fill="#ff526d" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700" letter-spacing="3">BUILD // SECURE // SHIP</text>
 
-  <text x="98" y="210" fill="#c8ccd5" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="24">Cybersecurity Engineer · Linux Engineer · Android · iOS · Automation</text>
+  <text x="98" y="210" fill="#c8ccd5" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="24">Cybersecurity · Kali Linux · Vulnerability Research · Defensive Security</text>
   <text x="98" y="246" fill="#8f96a3" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17">Practical tooling. Reproducible research. Systems built to be understood.</text>
 
   <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700">
@@ -60,9 +60,9 @@
     <rect x="264" y="294" width="102" height="34" rx="17" fill="#141820" stroke="#303640"/>
     <text x="286" y="316" fill="#dfe3ea">LINUX</text>
     <rect x="378" y="294" width="118" height="34" rx="17" fill="#141820" stroke="#303640"/>
-    <text x="400" y="316" fill="#dfe3ea">ANDROID</text>
+    <text x="400" y="316" fill="#dfe3ea">RESEARCH</text>
     <rect x="508" y="294" width="92" height="34" rx="17" fill="#141820" stroke="#303640"/>
-    <text x="531" y="316" fill="#dfe3ea">iOS</text>
+    <text x="531" y="316" fill="#dfe3ea">SOC</text>
     <rect x="612" y="294" width="136" height="34" rx="17" fill="#141820" stroke="#303640"/>
     <text x="634" y="316" fill="#dfe3ea">AUTOMATION</text>
   </g>
