@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <strong>Cybersecurity Engineer · Linux Engineer · Android/iOS Developer · Automation Builder</strong>
+  <strong>Cybersecurity Engineer · Linux & Windows Systems · Vulnerability Research · Software Development · Automation</strong>
 </p>
 
 <p align="center">
@@ -37,19 +37,21 @@ flowchart TB
     M --> INFRA["INFRASTRUCTURE"]
 
     SEC --> CDB["CyberDatabase<br/>Knowledge · Labs · OSINT · CTI"]
-    SEC --> PIX["GooglePixel<br/>Kernel · NetHunter · Wireless"]
-    SEC --> PAR["ParrotOS<br/>Workstation · Tooling · Hardening"]
-    SEC --> AND["Android Custom Offensive Security<br/>Authorized Lab Research"]
+    SEC --> RES["Vulnerability Research<br/>CVE Analysis · Metasploit · Detection"]
+    SEC --> SOC["Defensive Security<br/>Wazuh · SIEM · Threat Hunting"]
+    SEC --> NOTES["Cybersecurity Notes<br/>Coursework · Labs · Cheat Sheets"]
+    SEC --> MOBILE["Mobile & Wireless<br/>Android · NetHunter · Device Security"]
 
     DEV --> IOS["iOS Applications<br/>Swift · SwiftUI"]
     IOS --> CS["CarrySplit"]
     IOS --> NL["NudgList"]
     IOS --> LL["LumaLilt"]
 
-    INFRA --> NET["Linux · Networking · VPN"]
-    INFRA --> AUTO["Python · Automation · APIs"]
-    INFRA --> SELF["Self-Hosted Systems"]
-    INFRA --> OMA["Omarchy<br/>Linux Workstation · CLI · Dev Environment"]
+    INFRA --> KALI["Kali Linux<br/>Primary Security Workstation"]
+    INFRA --> UBUNTU["Ubuntu Server<br/>Services · Self-Hosting"]
+    INFRA --> WIN["Windows<br/>Administration · Security Labs"]
+    INFRA --> LAB["Proxmox · Virtualization<br/>Networking · VPN · Isolated Labs"]
+    INFRA --> AUTO["Python · PowerShell<br/>Automation · APIs"]
 
     classDef root fill:#161a22,stroke:#ff304f,color:#ffffff,stroke-width:3px;
     classDef major fill:#11151c,stroke:#ff526d,color:#ffffff,stroke-width:2px;
@@ -57,7 +59,7 @@ flowchart TB
 
     class M root;
     class SEC,DEV,INFRA major;
-    class CDB,PIX,PAR,AND,IOS,CS,NL,LL,NET,AUTO,SELF,OMA node;
+    class CDB,RES,SOC,NOTES,MOBILE,IOS,CS,NL,LL,KALI,UBUNTU,WIN,LAB,AUTO node;
 ~~~
 
 <p align="center">
@@ -72,9 +74,9 @@ flowchart TB
 
 ### 🛡️ [CyberDatabase](https://github.com/m4ckDev/CyberDatabase)
 
-**Central security knowledge system**
+**Central cybersecurity knowledge and research system**
 
-Labs, research, OSINT, CTI, hardware references, automation, training material, technical documentation, and reproducible security workflows.
+Security knowledge base, authorized labs, OSINT, CTI, CyberDeck research, automation, defensive monitoring, technical documentation, and reproducible security workflows.
 
 <code>cybersecurity</code> <code>osint</code> <code>cti</code> <code>research</code> <code>labs</code>
 
@@ -94,11 +96,35 @@ Google Pixel security work including Bluejay kernel development, Kali NetHunter,
 <tr>
 <td width="50%" valign="top">
 
+### 📚 [Cybersecurity-Notes](https://github.com/m4ckDev/Cybersecurity-Notes)
+
+**Cybersecurity coursework and practical study vault**
+
+Version-controlled course notes, authorized lab write-ups, cheat sheets, tool references, exam preparation, and reusable documentation templates.
+
+<code>cybersecurity</code> <code>education</code> <code>markdown</code> <code>labs</code>
+
+</td>
+<td width="50%" valign="top">
+
+### 🌐 [NetworkAuditToolkit](https://github.com/m4ckDev/NetworkAuditToolkit)
+
+**Network auditing and security assessment**
+
+Python-based network inventory, service identification, security configuration assessment, and reporting for authorized environments.
+
+<code>python</code> <code>networking</code> <code>auditing</code> <code>reporting</code>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### 🦜 [ParrotOS](https://github.com/m4ckDev/ParrotOS)
 
-**Security workstation engineering**
+**Linux security workstation research**
 
-Parrot OS customization, system troubleshooting, security tooling, networking, driver work, workstation hardening, and reproducible configuration.
+Earlier Parrot OS customization and ongoing reference material for Linux troubleshooting, security tooling, driver work, hardening, and reproducible configuration.
 
 <code>linux</code> <code>parrot</code> <code>security</code> <code>networking</code> <code>automation</code>
 
@@ -118,14 +144,38 @@ Android-focused tooling and research for controlled labs, owned devices, and aut
 <tr>
 <td colspan="2" valign="top">
 
-### 🖥️ [Omarchy](https://github.com/omacom/omarchy)
+### 🖥️ Current Research & Lab Infrastructure
 
-**Primary Linux engineering + command-center environment**
+**Kali Linux · Ubuntu Server · Windows**
 
-Omarchy is part of the daily Linux workflow: terminal-first development, system engineering, security tooling, CLI/TUI workflows, automation, and the workstation layer used to build and operate the broader m4ckDev environment.
+My primary security workstation is Kali Linux, supported by Ubuntu Server and Windows environments for systems administration, defensive monitoring, software development, and controlled security research.
 
-<code>linux-engineering</code> <code>omarchy</code> <code>terminal</code> <code>cli</code> <code>automation</code> <code>workstation</code>
+Current work includes CVE documentation, Metasploit Framework reference material, patch verification research, Wazuh/SIEM monitoring, Proxmox virtualization, and reproducible lab exercises. Sensitive research stays private until appropriate for disclosure.
 
+<code>kali-linux</code> <code>ubuntu-server</code> <code>windows</code> <code>metasploit</code> <code>wazuh</code> <code>proxmox</code>
+
+</td>
+</tr>
+</table>
+
+## OPERATING ENVIRONMENT
+
+<table>
+<tr>
+<td width="33%" align="center" valign="top">
+<img src="https://img.shields.io/badge/Kali_Linux-111111?style=for-the-badge&logo=kalilinux&logoColor=557C94" alt="Kali Linux"><br>
+<strong>Primary workstation</strong><br>
+Security research · Linux tooling · authorized lab validation · networking
+</td>
+<td width="33%" align="center" valign="top">
+<img src="https://img.shields.io/badge/Ubuntu_Server-111111?style=for-the-badge&logo=ubuntu&logoColor=E95420" alt="Ubuntu Server"><br>
+<strong>Server infrastructure</strong><br>
+Self-hosted services · automation · containers · monitoring
+</td>
+<td width="33%" align="center" valign="top">
+<img src="https://img.shields.io/badge/Windows-111111?style=for-the-badge&logo=microsoft&logoColor=0078D4" alt="Windows"><br>
+<strong>Windows systems</strong><br>
+PowerShell · administration · development · endpoint security
 </td>
 </tr>
 </table>
@@ -157,9 +207,14 @@ Omarchy is part of the daily Linux workflow: terminal-first development, system 
 
 <p align="center">
   <img src="https://img.shields.io/badge/Linux-111111?style=for-the-badge&logo=linux&logoColor=white" alt="Linux">
-  <img src="https://img.shields.io/badge/Omarchy-111111?style=for-the-badge&logo=archlinux&logoColor=1793D1" alt="Omarchy">
+  <img src="https://img.shields.io/badge/Ubuntu_Server-111111?style=for-the-badge&logo=ubuntu&logoColor=E95420" alt="Ubuntu Server">
+  <img src="https://img.shields.io/badge/Windows-111111?style=for-the-badge&logo=microsoft&logoColor=0078D4" alt="Windows">
   <img src="https://img.shields.io/badge/Android-111111?style=for-the-badge&logo=android&logoColor=3DDC84" alt="Android">
   <img src="https://img.shields.io/badge/Kali_Linux-111111?style=for-the-badge&logo=kalilinux&logoColor=557C94" alt="Kali Linux">
+  <img src="https://img.shields.io/badge/Metasploit-111111?style=for-the-badge&logo=metasploit&logoColor=2596CD" alt="Metasploit">
+  <img src="https://img.shields.io/badge/Proxmox-111111?style=for-the-badge&logo=proxmox&logoColor=E57000" alt="Proxmox">
+  <img src="https://img.shields.io/badge/Wazuh-111111?style=for-the-badge&logoColor=white" alt="Wazuh">
+  <img src="https://img.shields.io/badge/PowerShell-111111?style=for-the-badge&logo=powershell&logoColor=5391FE" alt="PowerShell">
   <img src="https://img.shields.io/badge/Swift-111111?style=for-the-badge&logo=swift&logoColor=F05138" alt="Swift">
   <img src="https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python">
   <img src="https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=F05032" alt="Git">
@@ -171,10 +226,10 @@ Omarchy is part of the daily Linux workflow: terminal-first development, system 
 
 <table>
 <tr>
-<td width="25%" align="center"><strong>Security</strong><br>OSINT · CTI · Wireless · Auditing</td>
-<td width="25%" align="center"><strong>Systems</strong><br>Linux · Android · Kernels · Networking</td>
-<td width="25%" align="center"><strong>Software</strong><br>Swift · Python · APIs · Automation</td>
-<td width="25%" align="center"><strong>Infrastructure</strong><br>Containers · Databases · Self-hosting</td>
+<td width="25%" align="center"><strong>Security</strong><br>CVE Research · OSINT · CTI · Detection</td>
+<td width="25%" align="center"><strong>Systems</strong><br>Kali · Ubuntu Server · Windows · Android</td>
+<td width="25%" align="center"><strong>Software</strong><br>Swift · Python · PowerShell · APIs</td>
+<td width="25%" align="center"><strong>Infrastructure</strong><br>Proxmox · Wazuh · Networking · Self-hosting</td>
 </tr>
 </table>
 
@@ -206,15 +261,16 @@ Omarchy is part of the daily Linux workflow: terminal-first development, system 
 ## CURRENT FOCUS
 
 ~~~text
-[01] Cybersecurity Engineering
-[02] Linux Engineering / Omarchy / Networking / VPN
-[03] Android Kernel Development
-[04] Kali NetHunter
-[05] Wireless Security Research
-[06] OSINT / Cyber Threat Intelligence
-[07] Swift / SwiftUI / iOS
-[08] Python / Automation
-[09] Self-Hosted Infrastructure
+[01] Kali Linux / Ubuntu Server / Windows Systems
+[02] Vulnerability Research / CVE Documentation / Patch Verification
+[03] Metasploit Framework / Authorized Laboratory Research
+[04] SOC Engineering / Wazuh / SIEM / Defensive Detection
+[05] Proxmox / Virtualization / Self-Hosted Infrastructure
+[06] OSINT / Cyber Threat Intelligence / Network Auditing
+[07] Cybersecurity Coursework / Technical Documentation
+[08] Python / PowerShell / APIs / Automation
+[09] Android / Kali NetHunter / Wireless Security
+[10] Swift / SwiftUI / iOS Application Development
 ~~~
 
 ## SUPPORT THE WORK
@@ -223,7 +279,7 @@ Omarchy is part of the daily Linux workflow: terminal-first development, system 
 <tr>
 <td width="68%" valign="middle">
 
-Open-source research, documentation, device testing, lab infrastructure, hosting, and hardware all have real costs.
+Open-source security documentation, software development, device testing, lab infrastructure, hosting, and hardware all have real costs.
 
 If this work saves you time, teaches you something useful, or helps you build your own lab, sponsorship directly supports continued development.
 
