@@ -82,6 +82,19 @@ Security knowledge base, authorized labs, OSINT, CTI, CyberDeck research, automa
 </td>
 <td width="50%" valign="top">
 
+### 📚 [Cybersecurity-Notes](https://github.com/m4ckDev/Cybersecurity-Notes)
+
+**Cybersecurity coursework and practical study vault**
+
+Version-controlled course notes, authorized lab write-ups, cheat sheets, tool references, exam preparation, and reusable documentation templates.
+
+<code>cybersecurity</code> <code>education</code> <code>markdown</code> <code>labs</code>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### 🔎 [OSINT](https://github.com/m4ckDev/OSINT)
 
 **Open-source intelligence resource collection**
