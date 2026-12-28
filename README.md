@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <strong>Cybersecurity Engineer · Kali Linux · Vulnerability Research · Defensive Security · Automation</strong>
+  <strong>Cybersecurity & Linux Engineering · Security Education · Defensive Security · Automation</strong>
 </p>
 
 <p align="center">
@@ -25,6 +25,16 @@
 <p align="center">
   <img src="./assets/section-divider.svg" width="88%" alt="">
 </p>
+
+## START HERE
+
+**[CyberDatabase — cybersecurity portfolio](https://github.com/m4ckDev/CyberDatabase)** is my central learning and evidence hub.
+
+- [Master roadmap](https://github.com/m4ckDev/CyberDatabase/blob/main/ROADMAP.md) — structured degree, certification and practical learning milestones.
+- [Project portfolio](https://github.com/m4ckDev/CyberDatabase/tree/main/projects) — infrastructure, SOC, AWS, automation and assessment case studies.
+- [Study schedule](https://github.com/m4ckDev/CyberDatabase/blob/main/roadmap/2027-study-schedule.md) — monthly objectives and weekly review.
+
+Progress is documented with original, sanitized evidence. Planned credentials are not claimed as earned.
 
 ## SYSTEM MAP
 
@@ -82,9 +92,9 @@ Security knowledge base, authorized labs, OSINT, CTI, CyberDeck research, automa
 </td>
 <td width="50%" valign="top">
 
-### 📚 [Cybersecurity-Notes](https://github.com/m4ckDev/Cybersecurity-Notes)
+### 📚 [Education and study vault](https://github.com/m4ckDev/CyberDatabase/tree/main/education/UAGC)
 
-**Cybersecurity coursework and practical study vault**
+**Consolidated coursework and practical study vault**
 
 Version-controlled course notes, authorized lab write-ups, cheat sheets, tool references, exam preparation, and reusable documentation templates.
 
@@ -95,24 +105,24 @@ Version-controlled course notes, authorized lab write-ups, cheat sheets, tool re
 <tr>
 <td width="50%" valign="top">
 
-### 🔎 [OSINT](https://github.com/m4ckDev/OSINT)
+### ☁️ [Cloud security & homelab](https://github.com/m4ckDev/CyberDatabase/tree/main/projects)
 
-**Open-source intelligence resource collection**
+**Security engineering case studies**
 
-Curated tools, bookmarks, and investigative references for responsible OSINT research.
+Planned and verified work is clearly distinguished: isolated lab architecture, defensive monitoring, AWS and reproducible control validation.
 
-<code>osint</code> <code>research</code> <code>cti</code> <code>resources</code>
+<code>cloud</code> <code>infrastructure</code> <code>security</code> <code>evidence</code>
 
 </td>
 <td width="50%" valign="top">
 
-### 🌐 [NetworkAuditToolkit](https://github.com/m4ckDev/NetworkAuditToolkit)
+### 🛡️ [Defensive security guides](https://github.com/m4ckDev/CyberDatabase/tree/main/blue-team)
 
-**Network auditing and security assessment**
+**Detection, triage and remediation**
 
-Python-based network inventory, service identification, security configuration assessment, and reporting for authorized environments.
+Original learning notes and reviewed defensive reference guides, with emphasis on evidence, risk and control validation.
 
-<code>python</code> <code>networking</code> <code>auditing</code> <code>reporting</code>
+<code>soc</code> <code>networking</code> <code>detection</code> <code>reporting</code>
 
 </td>
 </tr>
@@ -177,7 +187,7 @@ I welcome cybersecurity educators, YouTubers, streamers, researchers, and techni
 ### 🤝 Start here
 
 - [CyberDatabase](https://github.com/m4ckDev/CyberDatabase) — security knowledge and research
-- [Cybersecurity-Notes](https://github.com/m4ckDev/Cybersecurity-Notes) — study material and lab documentation
+- [Education and study vault](https://github.com/m4ckDev/CyberDatabase/tree/main/education/UAGC) — study material and lab documentation
 - [NetworkAuditToolkit](https://github.com/m4ckDev/NetworkAuditToolkit) — network assessment utilities
 
 Feature public resources in your content according to their respective licenses. Credit and links back to the original repository are appreciated. For collaboration ideas, open a relevant issue or connect through my website.
