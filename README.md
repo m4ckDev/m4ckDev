@@ -309,5 +309,5 @@ If this work saves you time, teaches you something useful, or helps you build yo
 </p>
 
 <p align="center">
-  <strong>BUILD IT. SECURE IT. LAUNCH IT.</strong>
+  <strong>BUILD. BREAK. DOMINATE.</strong>
 </p>
